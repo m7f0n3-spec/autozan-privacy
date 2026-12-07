@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AutoZan</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.7;
+      color: #1e293b;
+      background: #f8fafc;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+    h1 { color: #0f172a; margin-top: 0; }
+    h2 { color: #0f172a; margin-top: 28px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    .meta { color: #64748b; font-size: 0.95rem; margin-bottom: 24px; }
+    .rtl { direction: rtl; text-align: right; margin-top: 40px; padding-top: 24px; border-top: 2px solid #e2e8f0; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy — AutoZan</h1>
+    <p class="meta"><strong>Developer:</strong> A. Coder &nbsp;|&nbsp; <strong>Effective Date:</strong> December 2026</p>
+
+    <p><strong>AutoZan</strong> is an offline-first OBD-II vehicle diagnostics application developed by <strong>A. Coder</strong>. Your privacy is important to us, and this policy explains what information the app accesses and how it is handled.</p>
+
+    <h2>1. Data Collection & Local Storage</h2>
+    <p>AutoZan does <strong>not</strong> require user registration and does <strong>not</strong> upload your vehicle diagnostic data, fault codes (DTCs), VIN, live sensor telemetry, scan history, or maintenance logs to any external server. All diagnostic records and app preferences are stored locally on your device.</p>
+
+    <h2>2. Permissions Used</h2>
+    <ul>
+      <li><strong>Bluetooth (BLUETOOTH_SCAN, BLUETOOTH_CONNECT, BLUETOOTH, BLUETOOTH_ADMIN):</strong> Used strictly to discover and communicate with ELM327 OBD-II diagnostic adapters via Bluetooth Classic or Bluetooth Low Energy (BLE).</li>
+      <li><strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION on Android 11 and below):</strong> Required by the Android operating system solely to scan for nearby Bluetooth OBD-II adapters on Android versions prior to Android 12. AutoZan does not track, record, or transmit your GPS location.</li>
+      <li><strong>Network / Internet (INTERNET, ACCESS_NETWORK_STATE):</strong> Used to connect to Wi-Fi ELM327 OBD-II adapters on your local network and to verify optional Google Play in-app purchases.</li>
+    </ul>
+
+    <h2>3. Device Identifier & Pro Licensing</h2>
+    <p>To support offline Pro activation and prevent unauthorized reuse of activation codes, AutoZan reads the device's Android ID locally to derive a non-reversible Device ID (<code>AZ-...</code>). This identifier is not transmitted to any developer server.</p>
+
+    <h2>4. In-App Purchases</h2>
+    <p>Optional Pro upgrades may be processed through <strong>Google Play Billing</strong>. Payment details are handled directly by Google Play in accordance with Google's Privacy Policy; AutoZan never receives or stores your credit card or payment account details.</p>
+
+    <h2>5. PDF Reports & Sharing</h2>
+    <p>When you export a diagnostic report as a PDF, the file is generated locally on your device and shared only when you explicitly choose an app via the Android share sheet.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>AutoZan is intended for vehicle owners and automotive technicians and is not directed at children under the age of 13.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at: <strong>kholatystudio@gmail.com</strong></p>
+
+    <div class="rtl" lang="ckb">
+      <h1>سیاسەتی تایبەتمەندی — AutoZan</h1>
+      <p><strong>AutoZan</strong> ئەپێکی پشکنینی ئۆتۆمبێلە (OBD-II) کە لە لایەن <strong>A. Coder</strong> پەرەی پێدراوە. هەموو داتاکانی پشکنینی ئۆتۆمبێل، کۆدی هەڵەکان، ژمارەی شاسی و تۆمارەکانی سێرڤس تەنها لەسەر خودی مۆبایلەکەت هەڵدەگیرێن و نانێردرێن بۆ هیچ سێرڤەرێکی دەرەکی.</p>
+      <ul>
+        <li><strong>مۆڵەتی بلوتوس و شوێن (Bluetooth & Location):</strong> تەنها بۆ دۆزینەوە و پەیوەستبوون بە ئامێری پشکنەری ELM327 بەکاردێت (سیستەمی ئەندڕۆید لە وەشانی ١١ و خوارتر داوای مۆڵەتی شوێن دەکات بۆ گەڕانی بلوتوس). ئەپەکە شوێنی جوگرافیت تۆمار ناکات و نانێرێت.</li>
+        <li><strong>ناسنامەی ئامێر و وەشانی Pro:</strong> تەنها بۆ چالاککردنی کۆدی Pro بە شێوەی ئۆفلاین سوود لە IDـی ئامێر وەردەگیرێت، و کڕینەکانیش لە ڕێگەی Google Play Billing ئەنجام دەدرێن.</li>
+        <li><strong>پەیوەندی:</strong> بۆ هەر پرسیارێک پەیوەندی بکە بە: <strong>kholatystudio@gmail.com</strong></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
